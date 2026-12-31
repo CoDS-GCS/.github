@@ -1,8 +1,8 @@
 ![Concordia Data Systems (CoDS) Lab](https://raw.githubusercontent.com/CoDS-GCS/.github/main/profile/cods-banner.png)
 
-We build open-source data systems that make AI agents reliable: they remember correctly, check their work, and can be trusted with data. The lab is part of the Gina Cody School of Engineering and Computer Science at Concordia University in Montreal. [Essam Mansour](https://emansour.com) founded it in 2019 and leads it.
+We build open-source data systems that make AI agents reliable: they remember correctly, check their work, and can be trusted with data. The lab is part of the Gina Cody School of Engineering and Computer Science at Concordia University in Montreal. [Essam Mansour](https://emansour.com) founded it in 2019 and leads it. Visit [codslab.ca](https://codslab.ca) for our research, people and news.
 
-| Systems and benchmarks | Team members since 2019 | Research collaborators | Partner organizations |
+| Systems and benchmarks | Team members since 2019 | Research collaborators | Collaborating organizations |
 |:---:|:---:|:---:|:---:|
 | **More than 15** | **20** | **More than 20** | **12** |
 
@@ -36,16 +36,17 @@ We build open-source data systems that make AI agents reliable: they remember co
 
 </details>
 
-### Built with partners
+### Collaboration and funding
 
 - **Google:** [RAGvis](https://github.com/google/ragvis) is released in Google's GitHub organization and built on KGLiDS ([EMNLP 2025](https://aclanthology.org/2025.emnlp-main.836/)).
 - **IBM Research:** joint work on [KGpip](https://github.com/CoDS-GCS/kgpip-public) ([VLDB 2022](https://www.vldb.org/pvldb/vol15/p2428-helali.pdf)).
-- **Funded R&D projects:** National Research Council Canada, National Bank of Canada, RBC Borealis AI and Qohash.
+- **Current funding:** NSERC and the National Research Council Canada.
+- **Completed Mitacs projects:** National Bank of Canada, RBC Borealis AI and Qohash.
 - **Universities:** McGill, Toronto, Waterloo, TU Berlin, KAUST and UT Arlington.
 
 ### People
 
-Since 2019, the lab has had 20 team members: 1 postdoctoral fellow, 9 PhD students, 7 master's students and 3 undergraduates. They have published with more than 20 collaborators from industry and academia. Our alumni work at Verily (Alphabet), IBM, Amazon, Snowflake, National Bank of Canada and Desjardins, or continue their research at Mila, McGill and Waterloo. [Meet the team](https://emansour.com/team/).
+Since 2019, the lab has had 20 team members: 1 postdoctoral fellow, 9 PhD students, 7 master's students and 3 undergraduates. They have published with more than 20 collaborators from industry and academia. Our alumni work at Verily (Alphabet), IBM, Amazon, Snowflake, National Bank of Canada and Desjardins, or continue their research at Mila, McGill and Waterloo. [Meet the team](https://codslab.ca/people/).
 
 ### Leadership
 
@@ -53,4 +54,4 @@ Essam Mansour was General Chair of [IEEE ICDE 2026](https://icde2026.github.io/p
 
 ### Work with us
 
-We welcome R&D partnerships, joint proposals and strong students. [Contact us](https://emansour.com/contact/) | [Publications](https://emansour.com/publications/) | [Research](https://emansour.com/research/)
+We welcome R&D partnerships, joint proposals and strong students. [Contact us](https://codslab.ca/join/) | [Publications](https://codslab.ca/publications/) | [Research](https://codslab.ca/research/)
