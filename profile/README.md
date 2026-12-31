@@ -1,10 +1,10 @@
-![Concordia Data Systems (CoDS) Lab](https://raw.githubusercontent.com/CoDS-GCS/.github/main/profile/banner.png)
+![Concordia Data Systems (CoDS) Lab](https://raw.githubusercontent.com/CoDS-GCS/.github/main/profile/cods-banner.png)
 
 We build open-source data systems that make AI agents reliable: they remember correctly, check their work, and can be trusted with data. The lab is part of the Gina Cody School of Engineering and Computer Science at Concordia University in Montreal. [Essam Mansour](https://emansour.com) founded it in 2019 and leads it.
 
-| Systems and benchmarks | Researchers since 2019 | Industry and government partners | Partner universities |
+| Systems and benchmarks | Team members since 2019 | Research collaborators | Partner organizations |
 |:---:|:---:|:---:|:---:|
-| **More than 15** | **20** | **6** | **6** |
+| **More than 15** | **20** | **More than 20** | **12** |
 
 ### What we build
 
@@ -45,7 +45,7 @@ We build open-source data systems that make AI agents reliable: they remember co
 
 ### People
 
-Since 2019, 20 researchers have trained in the lab, including current members: 1 postdoctoral fellow, 9 PhD students, 7 master's students and 3 undergraduates. Our alumni work at Verily (Alphabet), IBM, Amazon, Snowflake, National Bank of Canada and Desjardins, or continue their research at Mila, McGill and Waterloo. [Meet the team](https://emansour.com/team/).
+Since 2019, the lab has had 20 team members: 1 postdoctoral fellow, 9 PhD students, 7 master's students and 3 undergraduates. They have published with more than 20 collaborators from industry and academia. Our alumni work at Verily (Alphabet), IBM, Amazon, Snowflake, National Bank of Canada and Desjardins, or continue their research at Mila, McGill and Waterloo. [Meet the team](https://emansour.com/team/).
 
 ### Leadership
 
